@@ -8,11 +8,9 @@
 
 ### 🛠️ Tecnologias e ferramentas
 
-- **Linguagens:** Java, Python e JavaScript.
-- **Backend:** Spring Boot e APIs REST.
-- **Frontend:** HTML e CSS.
-- **Banco de dados:** MySQL e PostgreSQL.
-- **Ferramentas:** Git, GitHub e Docker.
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=java,python,js,html,css,spring,mysql,postgres,git,github,docker,vscode" />
+</p>
 
 ### 📫 Contato
 
